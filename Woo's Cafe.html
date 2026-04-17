@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Woo's café | Bypass Road</title>
+    <link rel="icon" type="image/x-icon" href="./imagesandicons/coffeeicon.avif">
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+
+        .navbar {
+            width: 100%;
+            height: 500px;
+            background-image: url(./imagesandicons/ediedd.jpg);
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            opacity: 0.9;
+            border: 2px solid black;
+        }
+
+        nav {
+            width: 100%;
+            display: flex;
+        }
+
+        .navcon {
+            width: 40%;
+            display: flex;
+            margin-top: 15px;
+            margin-left: 10px;
+        }
+
+        .navcon>img {
+            width: 50px;
+            height: 40px;
+            padding-right: 5px;
+        }
+
+        .navcon>h2 {
+            color: white;
+            font-size: 30px;
+            letter-spacing: 2px;
+            font-family: cursive;
+            background: -webkit-linear-gradient(#eee, #d5c0c0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .nav {
+            width: 50%;
+            margin-top: 15px;
+            margin-left: 10px;
+        }
+
+        .link {
+            text-decoration: none;
+            color: white;
+            letter-spacing: 5px;
+            padding: 10px;
+            font-weight: 700;
+            background: -webkit-linear-gradient(#eee, #d5c0c0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .contents {
+            margin-top: 100px;
+            margin-left: 800px;
+            font-size: 25px;
+            background: -webkit-linear-gradient(#eee, #d5c0c0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .main2 {
+            background-color: rgba(122, 77, 35);
+            width: 100%;
+            height: 2000px;
+            border: 2px solid black;
+        }
+
+        .main2>h2 {
+            color: white;
+            text-align: center;
+            margin-top: 30px;
+            letter-spacing: 5px;
+        }
+
+        .main2>h4 {
+            color: white;
+            text-align: center;
+            letter-spacing: 7px;
+        }
+
+
+        .main2>.cards {
+            width: 100%;
+            height: 500px;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .card {
+            width: 250px;
+            height: 350px;
+            background-color: whitesmoke;
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        .card>img {
+            width: 200px;
+            height: 200px;
+            border-radius: 5px;
+        }
+
+        .card>.name {
+            text-align: center;
+        }
+
+        .card>.description {
+            text-align: center;
+            opacity: 0.8;
+        }
+
+        @media (max-width: 1024px) {
+            .contents {
+                margin-left: 50px;
+                margin-top: 80px;
+                font-size: 22px;
+            }
+
+            .nav {
+                width: 60%;
+            }
+
+            .cards {
+                flex-wrap: wrap;
+                height: auto;
+                gap: 20px;
+            }
+        }
+
+        @media (max-width: 768px) {
+
+            .navbar {
+                height: auto;
+                background-size: cover;
+            }
+
+            nav {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .navcon {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .nav {
+                width: 100%;
+                text-align: center;
+            }
+
+            .link {
+                display: inline-block;
+                padding: 8px;
+                letter-spacing: 2px;
+            }
+
+            .contents {
+                margin: 40px 20px;
+                text-align: center;
+                font-size: 20px;
+            }
+
+            .main2 {
+                height: auto;
+                padding-bottom: 50px;
+            }
+
+            .cards {
+                flex-direction: column;
+                align-items: center;
+                height: auto;
+            }
+
+            .card {
+                width: 90%;
+                max-width: 300px;
+            }
+
+            .card img {
+                width: 100%;
+                height: auto;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .contents h2 {
+                font-size: 22px;
+            }
+
+            .contents h3 {
+                font-size: 18px;
+            }
+
+            .contents h4 {
+                font-size: 16px;
+            }
+
+            .navcon h2 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="navbar">
+        <nav>
+            <div class="navcon">
+                <img src="./imagesandicons/pngtree-vector-coffee-icon-png-image_313905-removebg-preview.png" alt="coffee in nav">
+                <h2>WOO'S café</h2>
+            </div>
+            <div class="nav">
+                <a class="link">HOME</a>
+                <a class="link">ABOUT</a>
+                <a class="link">SHOP</a>
+                <a class="link">CONTACT US</a>
+            </div>
+        </nav>
+        <div class="contents">
+            <h2>Love in Every Sip!</h2><br>
+            <h3>Discover Woo's café.</h3><br>
+            <h4>Serving Caffeine since 2018!</h4>
+        </div>
+    </div>
+    <div class="main2">
+        <h2>Caffeine Surge</h2><br>
+        <h4>FINDING PEACE IN EVERY SIP</h4><br>
+        <div class="cards">
+            <div class="card">
+                <img src="./imagesandicons/espresso.webp" alt="Espresso">
+                <p class="name">Golden Hour -<i>Espresso</i></p>
+                <p class="description"> Perfectly balanced with a thick, golden crema and notes of toasted nuts</p>
+            </div>
+            <div class="card">
+                <img src="./imagesandicons/cappuccino.webp" alt="Cappucino">
+                <p class="name">The 'Cap'-<i>Cappuccino</i></p>
+                <p class="description"> Strong, frothed to perfection, and exactly how a morning should start</p>
+            </div>
+            <div class="card">
+                <img src="./imagesandicons/latte.webp" alt="Latte">
+                <p class="name">Better <i>"Latte"</i> Than Never</p>
+                <p class="description">Our classic, velvety house-blend latte that is worth the wait</p>
+            </div>
+            <div class="card">
+                <img src="./imagesandicons/macchiato.jpg" alt="Macchiato">
+                <p class="name">The 'Mac' -<i>Macchiato</i></p>
+                <p class="description">An intense, full-flavored shot balanced by a subtle hint of steamed milk for a
+                    smoother finish</p>
+            </div>
+        </div>
+
+        <h2>Pizza Mania</h2><br>
+        <h4>LIFE HAPPENS PIZZA HELPS!</h4><br>
+        <div class="cards">
+            <div class="card">
+                <img src="./imagesandicons/neapolitan-pizza-authentic.jpg" alt="Neopolitan">
+                <p class="name">New<i>Neopolitan Pizza</i></p>
+                <p class="description"> This delicious pie dates all the way back to the 18th century in Naples, Italy.
+                </p>
+            </div>
+            <div class="card">
+                <img src="./imagesandicons/pep.jfif" alt="Pepperoni">
+                <p class="name">Peppy<i>Pepperoni</i></p>
+                <p class="description"> One of the most popular American styles, featuring tomato sauce, mozzarella
+                    cheese and slices of savory pepperoni</p>
+            </div>
+            <div class="card">
+                <img src="./imagesandicons/newyokpizza.jpeg" alt="New York Pizza">
+                <p class="name">Novel<i>New York Pizza</i></p>
+                <p class="description">With its characteristic large, foldable slices and crispy outer crust, New York
+                    pizza is one of America’s most famous regional pizza types</p>
+            </div>
+            <div class="card">
+                <img src="./imagesandicons/cp.jpg" alt="Cheese Pull">
+                <p class="name">Lengthy<i>Cheese Pull</i></p>
+                <p class="description">An interactive, "tear-and-dip" style of pizza designed for maximum satisfaction
+                </p>
+            </div>
+        </div>
+
+        <h2>Cake Corner</h2><br>
+        <h4>BAKED FOR HAPPINESS!</h4><br>
+        <div class="cards">
+            <div class="card">
+                <img src="./imagesandicons/choco.jfif" alt="Chocolate cake">
+                <p class="name">Pure<i>Chocolate</i></p>
+                <p class="description"> Indulge in chocolate heaven
+                </p>
+            </div>
+            <div class="card">
+                <img src="./imagesandicons/butterscotch.jfif" alt="Butterscotch cake">
+                <p class="name">Buttery<i>Butterscotch</i></p>
+                <p class="description">Butter late than never</p>
+            </div>
+            <div class="card">
+                <img src="./imagesandicons/rv.jfif" alt="Red velvet cake">
+                <p class="name">Ready<i>Red Velvet</i></p>
+                <p class="description">Red velvet magic in every bite</p>
+            </div>
+            <div class="card">
+                <img src="./imagesandicons/strawberry.webp" alt="Strawberry Cake">
+                <p class="name">Strange<i>Strawberry
+                    </i></p>
+                <p class="description">Berrylicious bite takes you to heavenly feel
+                </p>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
